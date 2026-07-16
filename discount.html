@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=parseInt(prompt("Enter the num"))
+        switch(true){
+            case(a>500):{
+                 let d=a*(10/100)
+                  let p=a-d
+         document.write("Discount amount is",d + "<br>")
+        document.write("Discount amount is",p + "<br>")
+                break;
+            }
+             case(a>1000):{
+                let d=a*(20/100)
+                 let p=a-d
+         document.write("Discount amount is",d + "<br>")
+        document.write("Discount amount is",p + "<br>")
+       
+                break;
+            }
+            
+            default:{
+                document.write("No discount")
+            }
+
+        }
+    </script> 
+</body>
+</html>
